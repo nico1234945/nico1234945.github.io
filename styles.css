@@ -168,27 +168,12 @@ main a:hover {
 
 
 
-main ul.d {
+main ul {
   list-style-type: disc;
-  margin: 0;
-  padding: 0;
+   list-style-type: disc; 
+   list-style-position: inside; 
 }
 
-main li.d {
-
-  font-family: "Amaranth", sans-serif;
-  color: black;
-  text-align: left;
-  text-decoration: none;
-}
-
-main li a:hover:not(.active) {
-    color: rgb(4, 142, 22);
-}
-
-main .active {
-    color: rgb(24, 218, 82);
-}
 
 
 
