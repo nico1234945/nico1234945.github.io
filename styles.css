@@ -166,6 +166,19 @@ main a:hover {
     color: rgb(24, 218, 82);
 }
 
+main ul {
+}
+main li {
+}
+main a ul {
+    color: rgb(4, 142, 22);
+}
+
+main a:hover li{
+    color: rgb(24, 218, 82);
+}
+
+
 footer {
     text-align: center;
     color: #29272773;
