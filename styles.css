@@ -166,17 +166,30 @@ main a:hover {
     color: rgb(24, 218, 82);
 }
 
-main ul {
+
+
+main ul.d {
+  list-style-type: disc;
+  margin: 0;
+  padding: 0;
 }
-main li {
+
+main li.d {
+
+  font-family: "Amaranth", sans-serif;
+  color: black;
+  text-align: left;
+  text-decoration: none;
 }
-main a ul {
+
+main li a:hover:not(.active) {
     color: rgb(4, 142, 22);
 }
 
-main a:hover li{
+main .active {
     color: rgb(24, 218, 82);
 }
+
 
 
 footer {
